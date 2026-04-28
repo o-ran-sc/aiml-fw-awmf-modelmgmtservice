@@ -1,3 +1,4 @@
 __pycache__/
 pytest_report.html
 assets
+docs/_build/
